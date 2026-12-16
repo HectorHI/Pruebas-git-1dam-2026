@@ -1,0 +1,9 @@
+# Ficheros propios de NetBeans
+nbproject/
+build.xml
+manifest.mf
+
+# Ficheros generados al compilar
+build/
+dist/
+*.class
